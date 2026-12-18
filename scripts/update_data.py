@@ -28,7 +28,7 @@ NOW = dt.datetime.now(dt.timezone.utc)
 REPOS = [
     "simple-linux", "gentoo-installer", "portage-store", "simple-linux-binhost", "kernel-matrix",
     "ustan", "tui-shim", "Ring-2Zero", "simple-linux-configs", "simple-locale",
-    "system-lab", "telegram-helper-rs",
+    "system-lab",
 ]
 # Where a feed entry for a repository links on this site (repos without a page link to GitHub).
 SITE_PAGE = {
