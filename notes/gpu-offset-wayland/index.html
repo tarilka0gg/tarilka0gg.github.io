@@ -29,7 +29,7 @@
       <p class="crumbs"><a href="../">Notes</a> /</p>
       <h2>Applying an NVIDIA GPU clock offset on Wayland</h2>
       <p class="lead">NV-CONTROL needs an X server. On a Wayland-only machine, I start one for a second at boot and shut it down.</p>
-      <ul class="meta"><li>Sep–Oct 2026</li><li>NVIDIA, Coolbits, Wayland, OpenRC</li><li><a href="https://github.com/tarilka0gg/gpu-undervolt">Source</a></li></ul>
+      <ul class="meta"><li>Sep–Oct 2026</li><li>NVIDIA, Coolbits, Wayland, OpenRC</li><li><a href="https://github.com/tarilka0gg/system-lab/tree/victus/gpu-undervolt">Source</a></li></ul>
 
       <div class="note-box"><p>Clock offsets change the voltage/frequency curve of the GPU. The values here (core +125 MHz, memory +250 MHz) are for my RTX 4070 Laptop GPU and my silicon only. Another chip may be unstable at them. Running the script repeatedly by hand under heavy GPU load once caused a real GPU fault on my machine (details below). Start with small offsets and test on your own hardware.</p></div>
 

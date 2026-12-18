@@ -83,18 +83,6 @@
    "releases": 0,
    "latest_release": null
   },
-  "power-scripts": {
-   "pushed_at": "2026-10-05T12:37:13Z",
-   "commits_30d": 0,
-   "releases": 0,
-   "latest_release": null
-  },
-  "gpu-undervolt": {
-   "pushed_at": "2026-10-05T12:37:15Z",
-   "commits_30d": 0,
-   "releases": 0,
-   "latest_release": null
-  },
   "telegram-helper-rs": {
    "pushed_at": "2026-10-05T18:58:13Z",
    "commits_30d": 0,
