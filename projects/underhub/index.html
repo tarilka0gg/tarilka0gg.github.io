@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>underhub — tarilka0gg</title>
+  <meta name="description" content="The pages of github.com in a terminal window: repositories, issues, pull requests, Actions and search, with pictures and tabs.">
+  <meta name="theme-color" content="#090b10">
+  <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="../../assets/fonts/lato-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../../assets/site.css">
+</head>
+<body class="inner">
+  <div class="waves" aria-hidden="true"><canvas></canvas></div>
+
+  <main class="page">
+    <header class="site-header">
+      <a class="name" href="../../">tarilka0gg</a>
+      <nav aria-label="Site">
+        <a href="../../projects/">Projects</a>
+        <a href="../../notes/">Notes</a>
+        <a href="../../updates/">Updates</a>
+        <a href="../../about/">About</a>
+        <a href="https://github.com/tarilka0gg">GitHub</a>
+      </nav>
+    </header>
+
+    <article class="article">
+      <p class="crumbs"><a href="../">Projects</a> /</p>
+      <h2>underhub</h2>
+      <p class="lead">The pages of github.com, with their pictures, in one terminal window. The command is <code>hub</code>.</p>
+      <ul class="meta"><li>MIT</li><li>Rust · GitHub API</li><li><a href="https://github.com/tarilka0gg/underhub">Source</a></li><li><a href="https://github.com/tarilka0gg/underhub/releases">Releases</a></li></ul>
+      <ul class="meta live" data-repo="underhub"></ul>
+
+      <h3>What it is</h3>
+      <p>Every page in <code>hub</code> is a github.com address, laid out like the website: the header, the tabs, the file table, the sidebar. Links in READMEs and comments open in place, and <code>Esc</code> goes back. READMEs come with their pictures, badges and playing GIFs.</p>
+      <figure><img src="../../assets/img/projects/underhub-repository.webp" alt="The repository page of cli/cli" width="1600" height="894" decoding="async"><figcaption>A repository, with its files, README and sidebar.</figcaption></figure>
+      <div class="gallery">
+<figure><img src="../../assets/img/projects/underhub-diff.webp" alt="The changes of a pull request" width="1600" height="894" decoding="async"><figcaption>A pull request's changes.</figcaption></figure>
+<figure><img src="../../assets/img/projects/underhub-search.webp" alt="Search results by kind" width="1600" height="894" decoding="async"><figcaption>Search across repositories, people, issues and code.</figcaption></figure>
+      </div>
+
+      <h3>What it does</h3>
+      <ul>
+        <li>Search with GitHub's own filters: repositories, people, issues, code, commits, discussions, topics.</li>
+        <li>Files with colours, blame, history and compare; insights with charts; editing and uploading.</li>
+        <li>Issues and pull requests: timelines, comments, labels, notes on lines, checks, merging.</li>
+        <li>Actions: runs, logs, starting and stopping workflows, artifacts.</li>
+        <li>GitHub's colours, or your terminal's own (<code>S</code>).</li>
+      </ul>
+
+      <h3>Using it</h3>
+<pre><code>hub                         # home
+hub owner/repo              # also owner/repo#12, @name, or any github.com address
+hub some words              # search
+hub --print owner/repo      # a page as plain text</code></pre>
+
+      <h3>Privacy</h3>
+      <p><code>hub</code> signs in with <code>GH_TOKEN</code> or the token of the <code>gh</code> command. The token goes to GitHub's API only. Pages are kept on disk for 30 days, readable by you only.</p>
+
+      <h3>Getting it</h3>
+<pre><code>curl -L https://github.com/tarilka0gg/underhub/releases/latest/download/hub-linux-$(uname -m).tar.gz | tar xz
+install -Dm755 hub-linux-$(uname -m)/hub ~/.local/bin/hub</code></pre>
+      <p>It runs on Intel, AMD and ARM.</p>
+
+      <h3>What was tested, and what was not</h3>
+      <p>A test walks over the real GitHub, reading only, follows every kind of link, and checks the request of every action against GitHub's published description without sending it. Most actions that change something have therefore not been tried for real. <a href="https://github.com/tarilka0gg/underhub/blob/master/docs/GOALS.md">GOALS.md</a> lists what works, what is untried and what GitHub's API does not allow.</p>
+
+      <nav class="next" aria-label="More">
+        <a href="../mcli/">← mcli</a>
+        <a href="../underlay/">underlay →</a>
+      </nav>
+    </article>
+
+    <footer class="lower">
+      <p>Linux developer · Gentoo · Rust</p>
+      <nav class="footer-links" aria-label="More">
+        <a href="../../">Home</a>
+        <span aria-hidden="true">/</span>
+        <a href="../../about/">About</a>
+      </nav>
+    </footer>
+  </main>
+
+  <script src="../../assets/waves.js" defer></script>
+  <script src="../../assets/live.js" defer></script>
+</body>
+</html>

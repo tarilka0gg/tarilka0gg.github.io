@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Projects — tarilka0gg</title>
-  <meta name="description" content="Simple Linux, its installer, Portage Store, ustan, tui-shim, Ring-2Zero, kernel-matrix and the other projects of tarilka0gg.">
+  <meta name="description" content="underchat, underterm, ytcli, mcli, underhub, underlay, Simple Linux, its installer, Portage Store, ustan and the other projects of tarilka0gg.">
   <meta name="theme-color" content="#090b10">
   <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
   <link rel="preload" href="../assets/fonts/lato-400.woff2" as="font" type="font/woff2" crossorigin>
@@ -27,9 +27,15 @@
 
     <section class="content wide">
       <h2>Projects</h2>
-      <p class="lead">A small Gentoo-based distribution and the tools it needed, mostly in Rust. Every project has screenshots and a README that says what was tested and what was not.</p>
+      <p class="lead">A family of terminal apps that show real pictures and video, a small Gentoo-based distribution, and the tools it needed. Mostly in Rust and C. Every project has screenshots and a README that says what was tested and what was not.</p>
 
       <nav class="jump" aria-label="On this page">
+        <a href="#underchat">underchat</a>
+        <a href="#underterm">underterm</a>
+        <a href="#ytcli">ytcli</a>
+        <a href="#mcli">mcli</a>
+        <a href="#underhub">underhub</a>
+        <a href="#underlay">underlay</a>
         <a href="#simple-linux">Simple Linux</a>
         <a href="#installer">Installer</a>
         <a href="#portage-store">Portage Store</a>
@@ -41,6 +47,112 @@
         <a href="../updates/">Updates</a>
       </nav>
 
+      <p class="section-label" id="terminal">In the terminal</p>
+      <div class="features">
+        <article class="feature" id="underchat">
+          <a class="shot" href="underchat/"><img src="../assets/img/underchat.webp" alt="A Telegram chat with photos and reactions in underchat" width="1280" height="762" decoding="async"></a>
+          <div>
+            <h3><a href="https://github.com/tarilka0gg/underchat">underchat</a></h3>
+            <p class="tagline">Telegram, WhatsApp and Discord in one terminal window.</p>
+            <ul class="points">
+              <li>Every account in one list, with pictures, stickers, playing GIFs, polls, reactions and bots.</li>
+              <li>Telegram voice and video calls and Discord voice channels, with noise removal that runs on your own computer.</li>
+              <li>Desktop notifications that follow the mute settings each network already has.</li>
+              <li>Scripts and AI agents can use the same accounts from the command line or over MCP, within limits you set.</li>
+            </ul>
+            <ul class="meta"><li>MIT</li><li>Rust · C · C++ · Go</li><li>since Dec 2026</li><li><a href="https://github.com/tarilka0gg/underchat/releases">Releases</a></li></ul>
+            <ul class="meta live" data-repo="underchat"></ul>
+            <p class="more"><a href="underchat/">Read more about underchat →</a></p>
+          </div>
+        </article>
+
+        <article class="feature" id="underterm">
+          <a class="shot" href="underterm/"><img src="../assets/img/underterm.webp" alt="underterm showing a photo of the Earth above a git log" width="1280" height="800" decoding="async"></a>
+          <div>
+            <h3><a href="https://github.com/tarilka0gg/underterm">underterm</a></h3>
+            <p class="tagline">A fast, light terminal built for pictures and video under the text.</p>
+            <ul class="points">
+              <li>Written in C and drawn on the CPU: about 8 MB for a new window, 4.6 ms from key press to picture.</li>
+              <li>Kitty graphics from shared memory; on Wayland with an Intel GPU, video goes to the compositor without a copy.</li>
+              <li>100,000 lines of scrollback with search, ligatures, clickable links, colour emoji, input methods.</li>
+              <li>Nothing is drawn and nothing wakes up while the screen does not change.</li>
+            </ul>
+            <ul class="meta"><li>MIT</li><li>C · Wayland · X11</li><li>since Dec 2026</li><li><a href="https://github.com/tarilka0gg/underterm/releases">Releases</a></li></ul>
+            <ul class="meta live" data-repo="underterm"></ul>
+            <p class="more"><a href="underterm/">Read more about underterm →</a></p>
+          </div>
+        </article>
+
+        <article class="feature" id="ytcli">
+          <a class="shot" href="ytcli/"><img src="../assets/img/ytcli.webp" alt="Search results as tiles with thumbnails in ytcli" width="1280" height="671" decoding="async"></a>
+          <div>
+            <h3><a href="https://github.com/tarilka0gg/ytcli">ytcli</a></h3>
+            <p class="tagline">A light YouTube player for the terminal.</p>
+            <ul class="points">
+              <li>Your Home, Subscriptions, History and Watch later through your browser's login, with no password and no copy kept.</li>
+              <li>Video right in the terminal; <code>yt</code> itself uses about 3 % of one core at 720p.</li>
+              <li>Sound keeps playing while you browse, and sponsor parts are skipped with SponsorBlock.</li>
+              <li>The release archive brings ffmpeg, yt-dlp and deno, and updates itself.</li>
+            </ul>
+            <ul class="meta"><li>MIT</li><li>Rust · FFmpeg</li><li>since Dec 2026</li><li><a href="https://github.com/tarilka0gg/ytcli/releases">Releases</a></li></ul>
+            <ul class="meta live" data-repo="ytcli"></ul>
+            <p class="more"><a href="ytcli/">Read more about ytcli →</a></p>
+          </div>
+        </article>
+
+        <article class="feature" id="mcli">
+          <a class="shot" href="mcli/"><img src="../assets/img/mcli.webp" alt="mcli playing a track: a round ASCII cover, spectrum bars and lyrics" width="1280" height="760" decoding="async"></a>
+          <div>
+            <h3><a href="https://github.com/tarilka0gg/mcli">mcli</a></h3>
+            <p class="tagline">A music player for your own library and SoundCloud.</p>
+            <ul class="points">
+              <li>Plays your music folder and SoundCloud, and keeps every track you play on disk, tagged and with its cover.</li>
+              <li>Mirrors your SoundCloud likes and playlists into folders; later runs fetch only what is new.</li>
+              <li>Spinning ASCII covers, a visualizer, synced lyrics and a 5-band equalizer.</li>
+              <li>A few percent of one core with the cover spinning at full frame rate.</li>
+            </ul>
+            <ul class="meta"><li>MIT</li><li>Rust · ALSA</li><li>since Dec 2026</li><li><a href="https://github.com/tarilka0gg/mcli/releases">Releases</a></li></ul>
+            <ul class="meta live" data-repo="mcli"></ul>
+            <p class="more"><a href="mcli/">Read more about mcli →</a></p>
+          </div>
+        </article>
+
+        <article class="feature" id="underhub">
+          <a class="shot" href="underhub/"><img src="../assets/img/underhub.webp" alt="The repository page of cli/cli in underhub" width="1280" height="716" decoding="async"></a>
+          <div>
+            <h3><a href="https://github.com/tarilka0gg/underhub">underhub</a></h3>
+            <p class="tagline">GitHub in the terminal, with the pages you know.</p>
+            <ul class="points">
+              <li>The same header, tabs, file table and sidebars as the website, to click or to press.</li>
+              <li>Repositories, issues, pull requests with review, Actions, discussions, projects, gists, profiles and insights.</li>
+              <li>Several pages open at once in tabs that load in the background.</li>
+              <li>One file that runs on any 64-bit Linux; an idle window uses no processor time.</li>
+            </ul>
+            <ul class="meta"><li>MIT</li><li>Rust · GitHub API</li><li>since Dec 2026</li><li><a href="https://github.com/tarilka0gg/underhub/releases">Releases</a></li></ul>
+            <ul class="meta live" data-repo="underhub"></ul>
+            <p class="more"><a href="underhub/">Read more about underhub →</a></p>
+          </div>
+        </article>
+
+        <article class="feature" id="underlay">
+          <a class="shot" href="underlay/"><img src="../assets/img/underlay.webp" alt="A ringed planet drawn by underlay as letters over half-size letters" width="820" height="533" decoding="async"></a>
+          <div>
+            <h3><a href="https://github.com/tarilka0gg/underlay">underlay</a></h3>
+            <p class="tagline">Terminal pictures in two layers.</p>
+            <ul class="points">
+              <li>Crisp letters on top, and a finer picture drawn under them with kitty graphics.</li>
+              <li>Thirteen styles, from half-size letters and Braille dots to the plain picture.</li>
+              <li>Images, animations and video, as a viewer or as a library.</li>
+              <li>The library that draws the pictures in underchat, ytcli, mcli and underhub.</li>
+            </ul>
+            <ul class="meta"><li>MIT</li><li>Rust library and viewer</li><li>since Dec 2026</li><li><a href="https://github.com/tarilka0gg/underlay/releases">Releases</a></li></ul>
+            <ul class="meta live" data-repo="underlay"></ul>
+            <p class="more"><a href="underlay/">Read more about underlay →</a></p>
+          </div>
+        </article>
+      </div>
+
+      <p class="section-label" id="linux">Simple Linux and the desktop</p>
       <div class="features">
         <article class="feature" id="simple-linux">
           <a class="shot" href="https://github.com/tarilka0gg/simple-linux"><img src="../assets/img/simple-linux.webp" alt="The Simple Linux live desktop: niri with the Noctalia bar and dock" width="1280" height="800" decoding="async"></a>
@@ -122,7 +234,6 @@
               <li>A launcher entry, an icon and its own window class for each terminal app, plus palette theming.</li>
             </ul>
             <ul class="meta"><li>GPL-3.0</li><li>Rust · GTK4 · layer-shell</li><li>since Oct 2026</li></ul>
-            <ul class="meta live" data-repo="tui-shim"></ul>
             <p class="more"><a href="tui-shim/">Read more about tui-shim →</a></p>
           </div>
         </article>
@@ -173,12 +284,12 @@
         </li>
       </ul>
 
-      <p class="section-label">Other</p>
-      <ul class="projects">
-      </ul>
-
       <p class="section-label" id="upstream">Upstream</p>
       <ul class="projects">
+        <li>
+          <div><a class="title" href="https://github.com/noctalia-dev/noctalia">Noctalia</a><span class="kind">Contributions</span></div>
+          <p class="desc">Nine merged changes to the Wayland desktop shell, most of them for speed: thumbnails decoded on a worker thread, files kept open between polls, fewer repeated lookups and layouts.</p>
+        </li>
         <li>
           <div><a class="title" href="https://github.com/danielrobbins/unroot">unroot</a><span class="kind">Contributions</span></div>
           <p class="desc">Testing and fixes for Daniel Robbins' Linux root filesystem tool: OCI layers, entering foreign-architecture roots through QEMU, test builds without LTO, dead-code cleanup. Tested end to end on x86-64 and arm64 roots.</p>

@@ -17,6 +17,7 @@ import json
 import os
 import pathlib
 import sys
+import urllib.error
 import urllib.parse
 import urllib.request
 
@@ -26,15 +27,18 @@ NOW = dt.datetime.now(dt.timezone.utc)
 
 # Repositories shown on the site. Others (forks, the profile repo, private work) are left out on purpose.
 REPOS = [
+    "underchat", "underterm", "ytcli", "mcli", "underhub", "underlay",
     "simple-linux", "gentoo-installer", "portage-store", "simple-linux-binhost", "kernel-matrix",
-    "ustan", "tui-shim", "Ring-2Zero", "simple-linux-configs", "simple-locale",
+    "ustan", "Ring-2Zero", "simple-linux-configs", "simple-locale",
     "system-lab",
 ]
 # Where a feed entry for a repository links on this site (repos without a page link to GitHub).
 SITE_PAGE = {
+    "underchat": "projects/underchat/", "underterm": "projects/underterm/", "ytcli": "projects/ytcli/",
+    "mcli": "projects/mcli/", "underhub": "projects/underhub/", "underlay": "projects/underlay/",
     "simple-linux": "projects/simple-linux/", "gentoo-installer": "projects/installer/",
     "portage-store": "projects/portage-store/", "ustan": "projects/ustan/",
-    "tui-shim": "projects/tui-shim/", "Ring-2Zero": "projects/ring-2zero/",
+    "Ring-2Zero": "projects/ring-2zero/",
 }
 # How a repository is named in the feed.
 DISPLAY = {
@@ -77,7 +81,14 @@ stats, feed = {}, []
 since = (NOW - dt.timedelta(days=30)).strftime("%Y-%m-%dT%H:%M:%SZ")
 
 for name in REPOS:
-    repo = api(f"/repos/{USER}/{name}")
+    try:
+        repo = api(f"/repos/{USER}/{name}")
+    except urllib.error.HTTPError as e:
+        if e.code != 404:
+            raise
+        # Renamed, deleted or made private: the rest of the site still gets its numbers.
+        print(f"::warning::{name} is not public any more, left out")
+        continue
     releases = [r for r in pages(f"/repos/{USER}/{name}/releases") if not r["draft"]]
     commits = pages(f"/repos/{USER}/{name}/commits?since={since}", limit=500)
     latest = releases[0] if releases else None

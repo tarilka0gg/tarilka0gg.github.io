@@ -27,12 +27,13 @@
 
     <section class="content wide">
       <h2>About</h2>
-      <p class="lead">Linux developer from Ukraine. I build a Gentoo-based distribution and the tools around it, mostly in Rust.</p>
+      <p class="lead">Linux developer from Ukraine. I build a Gentoo-based distribution, terminal apps that show real pictures and video, and the tools around them, mostly in Rust and C.</p>
 
       <div class="grid-2">
         <div>
           <p>I build <a href="https://github.com/tarilka0gg/simple-linux">Simple Linux</a>, a small distribution on top of Gentoo: the live images, the installer, the kernels it deploys, the binary packages it installs from and the desktop it boots into.</p>
-          <p>Around it are the desktop tools it needed: an <a href="../projects/#portage-store">app store for Portage</a>, a <a href="../projects/#ustan">Windows-style app installer</a>, <a href="../projects/#tui-shim">terminal apps that act like desktop apps</a> and a <a href="../projects/#ring-2zero">Wayland screen streamer</a>.</p>
+          <p>In the terminal I write my own terminal, <a href="../projects/underterm/">underterm</a>, and the apps that run in it: a <a href="../projects/underchat/">chat client</a>, a <a href="../projects/ytcli/">YouTube player</a>, a <a href="../projects/mcli/">music player</a> and <a href="../projects/underhub/">GitHub</a>. They share one <a href="../projects/underlay/">drawing library</a>.</p>
+          <p>Around the distribution are the desktop tools it needed: an <a href="../projects/#portage-store">app store for Portage</a>, a <a href="../projects/#ustan">Windows-style app installer</a>, <a href="../projects/#tui-shim">terminal apps that act like desktop apps</a> and a <a href="../projects/#ring-2zero">Wayland screen streamer</a>.</p>
         </div>
         <div>
           <p>My own machine is a gaming laptop running Gentoo that I tune myself, from the BIOS and kernel build to power limits and GPU clocks. Most of my tools started as something I needed there, and I keep <a href="https://github.com/tarilka0gg/system-lab">notes and measurements</a> of what worked and what did not.</p>
@@ -45,6 +46,10 @@
         <li>
           <div><span class="title">Distribution building</span></div>
           <p class="desc">Live ISOs, stage3, an installer with a resumable 16-phase pipeline, signed binary packages, release automation.</p>
+        </li>
+        <li>
+          <div><span class="title">Terminal apps</span></div>
+          <p class="desc">A terminal in C and apps with pictures, video and calls under the text, measured for speed, memory and idle power.</p>
         </li>
         <li>
           <div><span class="title">Desktop apps</span></div>
@@ -86,7 +91,7 @@
 
       <p class="section-label">Languages and tools</p>
       <ul class="chips">
-        <li>Rust</li><li>Zig</li><li>Shell</li><li>Python</li><li>C / C++</li><li>JavaScript</li>
+        <li>Rust</li><li>Zig</li><li>Shell</li><li>Python</li><li>C / C++</li><li>Go</li><li>JavaScript</li>
         <li>GTK4 + libadwaita</li><li>ratatui</li><li>Wayland</li><li>PipeWire</li><li>WebRTC</li><li>bubblewrap</li>
         <li>Portage &amp; ebuilds</li><li>OpenRC</li><li>Kconfig</li><li>Clang / LLVM</li><li>AutoFDO &amp; Propeller</li>
         <li>QEMU / KVM</li><li>GitHub Actions</li>
@@ -97,7 +102,7 @@
         <dt>Machine</dt><dd>HP Victus 16: Intel i7-14650HX, NVIDIA RTX 4070 laptop GPU</dd>
         <dt>System</dt><dd>Gentoo with OpenRC, a CachyOS-based kernel built with Clang</dd>
         <dt>Desktop</dt><dd>niri (scrolling tiling Wayland) with the Noctalia shell</dd>
-        <dt>Terminal</dt><dd>Ghostty, fish, micro</dd>
+        <dt>Terminal</dt><dd>underterm, zsh, micro</dd>
       </dl>
 
       <p class="section-label">Timeline</p>
@@ -107,6 +112,8 @@
         <li><span class="when">Aug 2026</span><p>Portage Store 0.1.0.</p></li>
         <li><span class="when">Sep 2026</span><p>system-lab and kernel-matrix. Work starts on the installer and on Simple Linux itself.</p></li>
         <li><span class="when">Oct 2026</span><p>The first Simple Linux release on October 5, then 43 releases by October 28. ustan, tui-shim, simple-locale and the signed binhost. First merged pull requests in Daniel Robbins' unroot, then work with BreezyOps Development Labs.</p></li>
+        <li><span class="when">Nov 2026</span><p>Nine changes merged into the Noctalia desktop shell, most of them for speed.</p></li>
+        <li><span class="when">Dec 2026</span><p>The terminal family: underlay, underterm, ytcli, mcli, underchat and underhub, all with releases.</p></li>
       </ol>
 
       <p class="section-label">Contact</p>

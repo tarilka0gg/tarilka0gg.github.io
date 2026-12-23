@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>mcli — tarilka0gg</title>
+  <meta name="description" content="A terminal music player for a local library and SoundCloud with spinning ASCII covers, synced lyrics and an equalizer.">
+  <meta name="theme-color" content="#090b10">
+  <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="../../assets/fonts/lato-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../../assets/site.css">
+</head>
+<body class="inner">
+  <div class="waves" aria-hidden="true"><canvas></canvas></div>
+
+  <main class="page">
+    <header class="site-header">
+      <a class="name" href="../../">tarilka0gg</a>
+      <nav aria-label="Site">
+        <a href="../../projects/">Projects</a>
+        <a href="../../notes/">Notes</a>
+        <a href="../../updates/">Updates</a>
+        <a href="../../about/">About</a>
+        <a href="https://github.com/tarilka0gg">GitHub</a>
+      </nav>
+    </header>
+
+    <article class="article">
+      <p class="crumbs"><a href="../">Projects</a> /</p>
+      <h2>mcli</h2>
+      <p class="lead">A terminal music player for your own music folder and SoundCloud. The command is <code>music</code>.</p>
+      <ul class="meta"><li>MIT</li><li>Rust · ALSA</li><li><a href="https://github.com/tarilka0gg/mcli">Source</a></li><li><a href="https://github.com/tarilka0gg/mcli/releases">Releases</a></li></ul>
+      <ul class="meta live" data-repo="mcli"></ul>
+
+      <h3>What it is</h3>
+      <p>mcli plays your local library, streams SoundCloud and keeps a copy of everything you listen to. Search works without an account; after logging in you also get your likes and playlists, and <code>D</code> mirrors them to disk. It plays FLAC, WAV, ALAC, MP3, OGG, Opus and AAC, all decoded inside the program.</p>
+      <div class="gallery">
+<figure><img src="../../assets/img/projects/mcli-now-playing.webp" alt="A round ASCII cover, spectrum bars and synced lyrics" width="1480" height="879" decoding="async"><figcaption>Now playing: a spinning cover, the spectrum and synced lyrics.</figcaption></figure>
+<figure><img src="../../assets/img/projects/mcli-library.webp" alt="The local library beside the playing track" width="1480" height="879" decoding="async"><figcaption>The library, with the cover of the playing track.</figcaption></figure>
+<figure><img src="../../assets/img/projects/mcli-soundcloud.webp" alt="SoundCloud search results" width="1480" height="879" decoding="async"><figcaption>SoundCloud search, without an account.</figcaption></figure>
+<figure><img src="../../assets/img/projects/mcli-albums.webp" alt="Tracks grouped by album" width="1480" height="879" decoding="async"><figcaption>Tracks grouped by album.</figcaption></figure>
+      </div>
+      <p>The library in the pictures is a generated demo; the SoundCloud results are a live public search.</p>
+
+      <h3>What it does</h3>
+      <ul>
+        <li>Covers in three styles, still or spinning. The layered one is drawn by <a href="../underlay/">underlay</a>, which began here.</li>
+        <li>Synced lyrics from <code>.lrc</code> files, tags, lrclib.net or Kugou, checked against artist and title.</li>
+        <li>A 5-band equalizer with presets, media keys and cover art through MPRIS, optional Discord status.</li>
+        <li>An idle player sleeps.</li>
+      </ul>
+
+      <h3>Getting it</h3>
+      <p>For Linux x86_64 there is an archive on the <a href="https://github.com/tarilka0gg/mcli/releases/latest">releases page</a>. Unpack it and run its <code>install.sh</code>; everything goes into your home directory.</p>
+      <p>It needs glibc 2.35 or newer and ALSA or PipeWire. It also builds on musl (Alpine). <code>music --update</code> installs the newest release.</p>
+
+      <h3>Credits</h3>
+      <p>mcli started from <a href="https://github.com/noobsera13-hash/music-cli">noobsera13-hash/music-cli</a>. This version drops YouTube Music, Yandex Music and radio, is English only, adds the SoundCloud saving and mirroring, and reworks audio and drawing to use less processor time and memory. The Windows, macOS and Android code of the original is still in the tree but not tested here.</p>
+
+      <nav class="next" aria-label="More">
+        <a href="../ytcli/">← ytcli</a>
+        <a href="../underhub/">underhub →</a>
+      </nav>
+    </article>
+
+    <footer class="lower">
+      <p>Linux developer · Gentoo · Rust</p>
+      <nav class="footer-links" aria-label="More">
+        <a href="../../">Home</a>
+        <span aria-hidden="true">/</span>
+        <a href="../../about/">About</a>
+      </nav>
+    </footer>
+  </main>
+
+  <script src="../../assets/waves.js" defer></script>
+  <script src="../../assets/live.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>underchat — tarilka0gg</title>
+  <meta name="description" content="A terminal client for Telegram, WhatsApp and Discord with pictures, stickers, GIFs, polls, calls and desktop notifications.">
+  <meta name="theme-color" content="#090b10">
+  <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="../../assets/fonts/lato-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../../assets/site.css">
+</head>
+<body class="inner">
+  <div class="waves" aria-hidden="true"><canvas></canvas></div>
+
+  <main class="page">
+    <header class="site-header">
+      <a class="name" href="../../">tarilka0gg</a>
+      <nav aria-label="Site">
+        <a href="../../projects/">Projects</a>
+        <a href="../../notes/">Notes</a>
+        <a href="../../updates/">Updates</a>
+        <a href="../../about/">About</a>
+        <a href="https://github.com/tarilka0gg">GitHub</a>
+      </nav>
+    </header>
+
+    <article class="article">
+      <p class="crumbs"><a href="../">Projects</a> /</p>
+      <h2>underchat</h2>
+      <p class="lead">Telegram, WhatsApp and Discord in one terminal window, with pictures, stickers, GIFs and calls. The command is <code>chat</code>.</p>
+      <ul class="meta"><li>MIT</li><li>Rust · C · C++ · Go</li><li><a href="https://github.com/tarilka0gg/underchat">Source</a></li><li><a href="https://github.com/tarilka0gg/underchat/releases">Releases</a></li></ul>
+      <ul class="meta live" data-repo="underchat"></ul>
+
+      <h3>What it is</h3>
+      <p>All accounts share one list, with tabs for each network. You can write, answer, edit, delete, react, vote in polls, press bot buttons and send files. Groups' topics and Discord servers' channels fold under their row, and the keys work in any keyboard layout.</p>
+      <p>Pictures are drawn by <a href="../underlay/">underlay</a>. In terminals with kitty graphics (<a href="../underterm/">underterm</a>, Ghostty, kitty) they are real pictures under the text; elsewhere they become text art.</p>
+      <div class="gallery">
+<figure><img src="../../assets/img/projects/underchat-chat.webp" alt="A Telegram chat with photos and reactions" width="1480" height="880" decoding="async"><figcaption>A chat with photos: the list, the chat, and who it is.</figcaption></figure>
+<figure><img src="../../assets/img/projects/underchat-poll.webp" alt="A poll in a group chat" width="1480" height="880" decoding="async"><figcaption>Polls are answered with a key.</figcaption></figure>
+<figure><img src="../../assets/img/projects/underchat-whatsapp.webp" alt="A WhatsApp group with a photo" width="1480" height="880" decoding="async"><figcaption>A WhatsApp group in the same window.</figcaption></figure>
+<figure><img src="../../assets/img/projects/underchat-over-mini.webp" alt="Photos drawn as letters over half-size letters" width="1480" height="880" decoding="async"><figcaption>The same kind of chat with pictures as text art.</figcaption></figure>
+      </div>
+      <p>The chats are made up. Photos: NASA, public domain.</p>
+
+      <h3>Calls</h3>
+      <p>Telegram one-to-one voice and video calls, Discord direct calls and voice channels, including other people's video and screens. Background noise is taken out of the microphone. "Only my voice" goes further and also removes other people near you; it learns your voice from a three-second recording that stays on your computer.</p>
+
+      <h3>Notifications</h3>
+      <p>New messages and calls come through the desktop's own notifications, one per chat. The chat you are looking at stays quiet, and a notification disappears once the chat is read, here or on the phone. They come while a <code>chat</code> window is open.</p>
+
+      <h3>Scripts and AI agents</h3>
+      <p><code>chat --cli</code> reads, searches and sends without the window. <code>chat --mcp</code> offers the same to an AI agent, which can also follow a chat and be told of new messages. A settings file says what agents may do.</p>
+<pre><code>chat --cli accounts
+chat --cli history ACCOUNT CHAT --since 2h
+echo "build done" | chat --cli send ACCOUNT CHAT -</code></pre>
+
+      <h3>How it works</h3>
+      <p>The window is written in Rust. Each network runs in its own helper process, so one crash does not take down the others: Telegram in C over TDLib, WhatsApp in Go over whatsmeow, Discord in C over libcurl. They talk to the window in lines of JSON.</p>
+
+      <h3>Getting it</h3>
+      <p>For Linux x86_64 there is an archive on the <a href="https://github.com/tarilka0gg/underchat/releases/latest">releases page</a>. Unpack it and run its <code>install.sh</code>; everything goes into your home directory.</p>
+      <p>One archive is for glibc 2.39 or newer (Ubuntu 24.04, Debian 13, Fedora 40), the other for musl (Alpine). Both need a processor from 2013 or later.</p>
+
+      <h3>What to know first</h3>
+      <div class="note-box"><p>underchat is unofficial and not made by Telegram, WhatsApp or Discord. WhatsApp and Discord do not allow third-party clients: using one can get an account limited or banned.</p></div>
+      <ul>
+        <li>Telegram needs an app id of your own from my.telegram.org.</li>
+        <li>The helpers are tested against stand-ins for Telegram and Discord, with memory checks, and both archives were installed on bare Debian and Alpine systems.</li>
+        <li>"Only my voice" was tested on recordings, not yet in a real call.</li>
+      </ul>
+
+      <nav class="next" aria-label="More">
+        <a href="../underterm/">underterm →</a>
+      </nav>
+    </article>
+
+    <footer class="lower">
+      <p>Linux developer · Gentoo · Rust</p>
+      <nav class="footer-links" aria-label="More">
+        <a href="../../">Home</a>
+        <span aria-hidden="true">/</span>
+        <a href="../../about/">About</a>
+      </nav>
+    </footer>
+  </main>
+
+  <script src="../../assets/waves.js" defer></script>
+  <script src="../../assets/live.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ytcli — tarilka0gg</title>
+  <meta name="description" content="A light terminal YouTube player with your own feeds, video drawn in the terminal and SponsorBlock.">
+  <meta name="theme-color" content="#090b10">
+  <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="../../assets/fonts/lato-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../../assets/site.css">
+</head>
+<body class="inner">
+  <div class="waves" aria-hidden="true"><canvas></canvas></div>
+
+  <main class="page">
+    <header class="site-header">
+      <a class="name" href="../../">tarilka0gg</a>
+      <nav aria-label="Site">
+        <a href="../../projects/">Projects</a>
+        <a href="../../notes/">Notes</a>
+        <a href="../../updates/">Updates</a>
+        <a href="../../about/">About</a>
+        <a href="https://github.com/tarilka0gg">GitHub</a>
+      </nav>
+    </header>
+
+    <article class="article">
+      <p class="crumbs"><a href="../">Projects</a> /</p>
+      <h2>ytcli</h2>
+      <p class="lead">A light terminal YouTube player: your own feeds, and the video drawn in the terminal. The command is <code>yt</code>.</p>
+      <ul class="meta"><li>MIT</li><li>Rust · FFmpeg</li><li><a href="https://github.com/tarilka0gg/ytcli">Source</a></li><li><a href="https://github.com/tarilka0gg/ytcli/releases">Releases</a></li></ul>
+      <ul class="meta live" data-repo="ytcli"></ul>
+
+      <h3>What it is</h3>
+      <p><code>yt</code> opens your Home, Subscriptions, Search, History and Watch later as tiles or as a list. It reads the YouTube cookies of the Firefox-family browser you are signed in with at every start and keeps no copy. Without a login, search and playback still work.</p>
+      <div class="gallery">
+<figure><img src="../../assets/img/projects/ytcli-grid.webp" alt="Search results as tiles" width="1600" height="838" decoding="async"><figcaption>Search results as tiles.</figcaption></figure>
+<figure><img src="../../assets/img/projects/ytcli-list.webp" alt="The list view with a preview" width="1600" height="838" decoding="async"><figcaption>The list view, with a preview of the selected video.</figcaption></figure>
+      </div>
+      <figure><img src="../../assets/img/projects/ytcli-player.webp" alt="A video playing in the terminal" width="1600" height="838" decoding="async"><figcaption>Playing, with the timeline and the keys in one line at the bottom.</figcaption></figure>
+      <p>Taken in Ghostty, signed out, with Blender Studio's open movies (CC BY).</p>
+
+      <h3>How it plays</h3>
+      <ul>
+        <li>Stream addresses come from one request to YouTube; <code>yt-dlp</code> is used only for what that does not give, such as live streams.</li>
+        <li>ffmpeg decodes straight to the size drawn, and the picture reaches the terminal through shared memory. Above 1080p, decoding moves to the GPU.</li>
+        <li>An optional helper for Intel graphics takes a 1080p60 video filling the window from 26 % to about 5 % of one core in <a href="../underterm/">underterm</a>.</li>
+        <li>Leave a video with <code>Esc</code> and its sound goes on while you browse.</li>
+        <li>SponsorBlock lookups send only a 4-digit hash prefix, never the video id.</li>
+      </ul>
+
+      <h3>Using it</h3>
+<pre><code>yt                  # Home
+yt lofi beats       # search
+yt &lt;link&gt;           # play; ?t=90 in the link starts there
+yt --update         # newest release</code></pre>
+
+      <h3>Getting it</h3>
+      <p>For Linux x86_64 there is an archive on the <a href="https://github.com/tarilka0gg/ytcli/releases/latest">releases page</a>. Unpack it and run its <code>install.sh</code>; everything goes into your home directory.</p>
+      <p>It needs glibc 2.35 or newer (Ubuntu 22.04, Debian 12, Fedora 36) and ALSA or PipeWire for sound.</p>
+
+      <h3>What to know first</h3>
+      <div class="note-box"><p>YouTube changes often. When a video does not play, the status line says why and <code>~/.cache/ytcli/errors.log</code> keeps the full reason; updating <code>yt-dlp</code> usually helps. Some VPNs and regions are refused by YouTube itself.</p></div>
+
+      <nav class="next" aria-label="More">
+        <a href="../underterm/">← underterm</a>
+        <a href="../mcli/">mcli →</a>
+      </nav>
+    </article>
+
+    <footer class="lower">
+      <p>Linux developer · Gentoo · Rust</p>
+      <nav class="footer-links" aria-label="More">
+        <a href="../../">Home</a>
+        <span aria-hidden="true">/</span>
+        <a href="../../about/">About</a>
+      </nav>
+    </footer>
+  </main>
+
+  <script src="../../assets/waves.js" defer></script>
+  <script src="../../assets/live.js" defer></script>
+</body>
+</html>

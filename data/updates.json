@@ -1,5 +1,181 @@
 [
  {
+  "date": "2026-12-23T22:29:51Z",
+  "title": "underchat 0.3.0",
+  "repo": "underchat",
+  "kind": "release",
+  "url": "https://github.com/tarilka0gg/underchat/releases/tag/v0.3.0",
+  "page": "projects/underchat/"
+ },
+ {
+  "date": "2026-12-23T13:53:09Z",
+  "title": "underterm 1.2.2",
+  "repo": "underterm",
+  "kind": "release",
+  "url": "https://github.com/tarilka0gg/underterm/releases/tag/v1.2.2",
+  "page": "projects/underterm/"
+ },
+ {
+  "date": "2026-12-23T12:46:31Z",
+  "title": "underterm 1.2.1",
+  "repo": "underterm",
+  "kind": "release",
+  "url": "https://github.com/tarilka0gg/underterm/releases/tag/v1.2.1",
+  "page": "projects/underterm/"
+ },
+ {
+  "date": "2026-12-23T11:17:39Z",
+  "title": "underhub 0.1.0",
+  "repo": "underhub",
+  "kind": "release",
+  "url": "https://github.com/tarilka0gg/underhub/releases/tag/v0.1.0",
+  "page": "projects/underhub/"
+ },
+ {
+  "date": "2026-12-23T11:14:16Z",
+  "title": "underchat 0.2.0",
+  "repo": "underchat",
+  "kind": "release",
+  "url": "https://github.com/tarilka0gg/underchat/releases/tag/v0.2.0",
+  "page": "projects/underchat/"
+ },
+ {
+  "date": "2026-12-23T11:07:32Z",
+  "title": "mcli 1.1.0",
+  "repo": "mcli",
+  "kind": "release",
+  "url": "https://github.com/tarilka0gg/mcli/releases/tag/v1.1.0",
+  "page": "projects/mcli/"
+ },
+ {
+  "date": "2026-12-23T11:07:21Z",
+  "title": "ytcli yt 1.1.0",
+  "repo": "ytcli",
+  "kind": "release",
+  "url": "https://github.com/tarilka0gg/ytcli/releases/tag/v1.1.0",
+  "page": "projects/ytcli/"
+ },
+ {
+  "date": "2026-12-23T11:07:09Z",
+  "title": "underterm 1.2.0",
+  "repo": "underterm",
+  "kind": "release",
+  "url": "https://github.com/tarilka0gg/underterm/releases/tag/v1.2.0",
+  "page": "projects/underterm/"
+ },
+ {
+  "date": "2026-12-23T11:07:03Z",
+  "title": "underlay 0.3.0",
+  "repo": "underlay",
+  "kind": "release",
+  "url": "https://github.com/tarilka0gg/underlay/releases/tag/v0.3.0",
+  "page": "projects/underlay/"
+ },
+ {
+  "date": "2026-12-21T22:33:28Z",
+  "title": "underchat 0.1.2",
+  "repo": "underchat",
+  "kind": "release",
+  "url": "https://github.com/tarilka0gg/underchat/releases/tag/v0.1.2",
+  "page": "projects/underchat/"
+ },
+ {
+  "date": "2026-12-21T22:30:11Z",
+  "title": "mcli 1.0.2",
+  "repo": "mcli",
+  "kind": "release",
+  "url": "https://github.com/tarilka0gg/mcli/releases/tag/v1.0.2",
+  "page": "projects/mcli/"
+ },
+ {
+  "date": "2026-12-21T22:29:16Z",
+  "title": "ytcli yt 1.0.2",
+  "repo": "ytcli",
+  "kind": "release",
+  "url": "https://github.com/tarilka0gg/ytcli/releases/tag/v1.0.2",
+  "page": "projects/ytcli/"
+ },
+ {
+  "date": "2026-12-21T22:28:30Z",
+  "title": "underlay 0.2.0",
+  "repo": "underlay",
+  "kind": "release",
+  "url": "https://github.com/tarilka0gg/underlay/releases/tag/v0.2.0",
+  "page": "projects/underlay/"
+ },
+ {
+  "date": "2026-12-21T22:26:26Z",
+  "title": "underterm 1.1.0",
+  "repo": "underterm",
+  "kind": "release",
+  "url": "https://github.com/tarilka0gg/underterm/releases/tag/v1.1.0",
+  "page": "projects/underterm/"
+ },
+ {
+  "date": "2026-12-21T21:36:36Z",
+  "title": "underchat 0.1.1",
+  "repo": "underchat",
+  "kind": "release",
+  "url": "https://github.com/tarilka0gg/underchat/releases/tag/v0.1.1",
+  "page": "projects/underchat/"
+ },
+ {
+  "date": "2026-12-21T20:46:54Z",
+  "title": "underchat 0.1.0",
+  "repo": "underchat",
+  "kind": "release",
+  "url": "https://github.com/tarilka0gg/underchat/releases/tag/v0.1.0",
+  "page": "projects/underchat/"
+ },
+ {
+  "date": "2026-12-19T20:26:53Z",
+  "title": "mcli 1.0.1",
+  "repo": "mcli",
+  "kind": "release",
+  "url": "https://github.com/tarilka0gg/mcli/releases/tag/v1.0.1",
+  "page": "projects/mcli/"
+ },
+ {
+  "date": "2026-12-19T20:26:45Z",
+  "title": "ytcli yt 1.0.1",
+  "repo": "ytcli",
+  "kind": "release",
+  "url": "https://github.com/tarilka0gg/ytcli/releases/tag/v1.0.1",
+  "page": "projects/ytcli/"
+ },
+ {
+  "date": "2026-12-18T23:11:01Z",
+  "title": "underterm 1.0.1",
+  "repo": "underterm",
+  "kind": "release",
+  "url": "https://github.com/tarilka0gg/underterm/releases/tag/v1.0.1",
+  "page": "projects/underterm/"
+ },
+ {
+  "date": "2026-12-18T21:23:46Z",
+  "title": "mcli 1.0.0",
+  "repo": "mcli",
+  "kind": "release",
+  "url": "https://github.com/tarilka0gg/mcli/releases/tag/v1.0.0",
+  "page": "projects/mcli/"
+ },
+ {
+  "date": "2026-12-18T21:22:23Z",
+  "title": "underterm 1.0.0",
+  "repo": "underterm",
+  "kind": "release",
+  "url": "https://github.com/tarilka0gg/underterm/releases/tag/v1.0.0",
+  "page": "projects/underterm/"
+ },
+ {
+  "date": "2026-12-18T20:37:18Z",
+  "title": "ytcli yt 1.0.0",
+  "repo": "ytcli",
+  "kind": "release",
+  "url": "https://github.com/tarilka0gg/ytcli/releases/tag/v1.0.0",
+  "page": "projects/ytcli/"
+ },
+ {
   "date": "2026-11-24T20:02:47Z",
   "title": "perf(clipboard): decode list thumbnails on a worker",
   "repo": "noctalia-dev/noctalia",
@@ -141,182 +317,6 @@
   "repo": "simple-linux",
   "kind": "release",
   "url": "https://github.com/tarilka0gg/simple-linux/releases/tag/v0.2.36",
-  "page": "projects/simple-linux/"
- },
- {
-  "date": "2026-10-19T22:08:06Z",
-  "title": "Simple Linux 0.2.35",
-  "repo": "simple-linux",
-  "kind": "release",
-  "url": "https://github.com/tarilka0gg/simple-linux/releases/tag/v0.2.35",
-  "page": "projects/simple-linux/"
- },
- {
-  "date": "2026-10-19T20:13:52Z",
-  "title": "Simple Linux 0.2.34",
-  "repo": "simple-linux",
-  "kind": "release",
-  "url": "https://github.com/tarilka0gg/simple-linux/releases/tag/v0.2.34",
-  "page": "projects/simple-linux/"
- },
- {
-  "date": "2026-10-18T23:06:56Z",
-  "title": "Simple Linux 0.2.33",
-  "repo": "simple-linux",
-  "kind": "release",
-  "url": "https://github.com/tarilka0gg/simple-linux/releases/tag/v0.2.33",
-  "page": "projects/simple-linux/"
- },
- {
-  "date": "2026-10-18T10:16:41Z",
-  "title": "Simple Linux 0.2.31",
-  "repo": "simple-linux",
-  "kind": "release",
-  "url": "https://github.com/tarilka0gg/simple-linux/releases/tag/v0.2.31",
-  "page": "projects/simple-linux/"
- },
- {
-  "date": "2026-10-18T09:32:09Z",
-  "title": "Simple Linux 0.2.30",
-  "repo": "simple-linux",
-  "kind": "release",
-  "url": "https://github.com/tarilka0gg/simple-linux/releases/tag/v0.2.30",
-  "page": "projects/simple-linux/"
- },
- {
-  "date": "2026-10-17T22:06:44Z",
-  "title": "Simple Linux 0.2.29",
-  "repo": "simple-linux",
-  "kind": "release",
-  "url": "https://github.com/tarilka0gg/simple-linux/releases/tag/v0.2.29",
-  "page": "projects/simple-linux/"
- },
- {
-  "date": "2026-10-17T19:58:40Z",
-  "title": "Simple Linux 0.2.28",
-  "repo": "simple-linux",
-  "kind": "release",
-  "url": "https://github.com/tarilka0gg/simple-linux/releases/tag/v0.2.28",
-  "page": "projects/simple-linux/"
- },
- {
-  "date": "2026-10-16T20:52:35Z",
-  "title": "Simple Linux 0.2.27",
-  "repo": "simple-linux",
-  "kind": "release",
-  "url": "https://github.com/tarilka0gg/simple-linux/releases/tag/v0.2.27",
-  "page": "projects/simple-linux/"
- },
- {
-  "date": "2026-10-16T11:14:41Z",
-  "title": "Simple Linux 0.2.26",
-  "repo": "simple-linux",
-  "kind": "release",
-  "url": "https://github.com/tarilka0gg/simple-linux/releases/tag/v0.2.26",
-  "page": "projects/simple-linux/"
- },
- {
-  "date": "2026-10-15T06:52:33Z",
-  "title": "Simple Linux 0.2.25",
-  "repo": "simple-linux",
-  "kind": "release",
-  "url": "https://github.com/tarilka0gg/simple-linux/releases/tag/v0.2.25",
-  "page": "projects/simple-linux/"
- },
- {
-  "date": "2026-10-14T16:17:56Z",
-  "title": "Simple Linux 0.2.24",
-  "repo": "simple-linux",
-  "kind": "release",
-  "url": "https://github.com/tarilka0gg/simple-linux/releases/tag/v0.2.24",
-  "page": "projects/simple-linux/"
- },
- {
-  "date": "2026-10-13T21:45:46Z",
-  "title": "Simple Linux 0.2.23",
-  "repo": "simple-linux",
-  "kind": "release",
-  "url": "https://github.com/tarilka0gg/simple-linux/releases/tag/v0.2.23",
-  "page": "projects/simple-linux/"
- },
- {
-  "date": "2026-10-12T10:43:57Z",
-  "title": "Simple Linux 0.2.22",
-  "repo": "simple-linux",
-  "kind": "release",
-  "url": "https://github.com/tarilka0gg/simple-linux/releases/tag/v0.2.22",
-  "page": "projects/simple-linux/"
- },
- {
-  "date": "2026-10-12T07:28:52Z",
-  "title": "Binhost kernels",
-  "repo": "simple-linux-binhost",
-  "kind": "release",
-  "url": "https://github.com/tarilka0gg/simple-linux-binhost/releases/tag/kernels",
-  "page": null
- },
- {
-  "date": "2026-10-09T14:32:28Z",
-  "title": "binhost (rolling)",
-  "repo": "simple-linux-binhost",
-  "kind": "release",
-  "url": "https://github.com/tarilka0gg/simple-linux-binhost/releases/tag/binhost",
-  "page": null
- },
- {
-  "date": "2026-10-08T21:51:36Z",
-  "title": "Simple Linux 0.2.21",
-  "repo": "simple-linux",
-  "kind": "release",
-  "url": "https://github.com/tarilka0gg/simple-linux/releases/tag/v0.2.21",
-  "page": "projects/simple-linux/"
- },
- {
-  "date": "2026-10-08T20:59:03Z",
-  "title": "Simple Linux 0.2.20",
-  "repo": "simple-linux",
-  "kind": "release",
-  "url": "https://github.com/tarilka0gg/simple-linux/releases/tag/v0.2.20",
-  "page": "projects/simple-linux/"
- },
- {
-  "date": "2026-10-08T19:41:16Z",
-  "title": "Simple Linux 0.2.19",
-  "repo": "simple-linux",
-  "kind": "release",
-  "url": "https://github.com/tarilka0gg/simple-linux/releases/tag/v0.2.19",
-  "page": "projects/simple-linux/"
- },
- {
-  "date": "2026-10-08T19:09:41Z",
-  "title": "Simple Linux 0.2.18",
-  "repo": "simple-linux",
-  "kind": "release",
-  "url": "https://github.com/tarilka0gg/simple-linux/releases/tag/v0.2.18",
-  "page": "projects/simple-linux/"
- },
- {
-  "date": "2026-10-08T18:31:11Z",
-  "title": "Simple Linux 0.2.17",
-  "repo": "simple-linux",
-  "kind": "release",
-  "url": "https://github.com/tarilka0gg/simple-linux/releases/tag/v0.2.17",
-  "page": "projects/simple-linux/"
- },
- {
-  "date": "2026-10-07T12:01:39Z",
-  "title": "Simple Linux 0.2.16",
-  "repo": "simple-linux",
-  "kind": "release",
-  "url": "https://github.com/tarilka0gg/simple-linux/releases/tag/v0.2.16",
-  "page": "projects/simple-linux/"
- },
- {
-  "date": "2026-10-07T08:43:21Z",
-  "title": "Simple Linux 0.2.15",
-  "repo": "simple-linux",
-  "kind": "release",
-  "url": "https://github.com/tarilka0gg/simple-linux/releases/tag/v0.2.15",
   "page": "projects/simple-linux/"
  }
 ]
