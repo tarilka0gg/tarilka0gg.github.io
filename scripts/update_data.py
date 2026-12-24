@@ -6,6 +6,7 @@ Writes:
                          commits in the last 30 days, release count. Read by assets/live.js.
   data/updates.json      the updates feed as data.
   updates/index.html     the feed, rendered between <!-- feed:start --> and <!-- feed:end -->.
+  about/index.html       the numbers, between <!-- numbers:start --> and <!-- numbers:end -->.
   index.html             the "Latest" line on the home page, between <!-- latest:start/end -->.
 
 Standard library only. GITHUB_TOKEN (optional) raises the API rate limit.
@@ -77,7 +78,7 @@ def fmt_date(d):
     return d.strftime("%b %d, %Y").replace(" 0", " ")
 
 
-stats, feed = {}, []
+stats, feed, merged = {}, [], 0
 since = (NOW - dt.timedelta(days=30)).strftime("%Y-%m-%dT%H:%M:%SZ")
 
 for name in REPOS:
@@ -114,7 +115,9 @@ for name in REPOS:
 
 # Merged pull requests to other people's public projects.
 q = urllib.parse.quote(f"is:pr author:{USER} is:merged is:public -user:{USER}")
-for pr in api(f"/search/issues?q={q}&sort=updated&order=desc&per_page=50")["items"]:
+found = api(f"/search/issues?q={q}&sort=updated&order=desc&per_page=50")
+merged = found["total_count"]
+for pr in found["items"]:
     owner_repo = pr["repository_url"].split("/repos/", 1)[1]
     feed.append({
         "date": pr["closed_at"],
@@ -157,6 +160,24 @@ items = "\n".join(feed_item(e, "../") for e in feed) or "        <li>No updates 
 stamp = fmt_date(NOW)
 replace_between(ROOT / "updates" / "index.html", "<!-- feed:start -->", "<!-- feed:end -->",
                 f'      <ul class="feed">\n{items}\n      </ul>\n      <p class="crumbs">Refreshed {stamp} from the GitHub API.</p>\n      ')
+
+busy = sorted((n for n in stats if stats[n]["commits_30d"]), key=lambda n: -stats[n]["commits_30d"])[:4]
+
+
+def named(n):
+    label = html.escape(DISPLAY.get(n, n))
+    return f'<a href="../{SITE_PAGE[n]}">{label}</a>' if n in SITE_PAGE else label
+
+
+numbers = [
+    ("Public projects", f"{len(stats)} on this site"),
+    ("Releases", f'{sum(s["releases"] for s in stats.values())} so far'),
+    ("Last 30 days", f'{sum(s["commits_30d"] for s in stats.values())} commits' + (", most in " + ", ".join(map(named, busy)) if busy else "")),
+    ("Merged upstream", f"{merged} pull requests in other people's public projects"),
+    ("Refreshed", f"{stamp}, by itself every day"),
+]
+replace_between(ROOT / "about" / "index.html", "<!-- numbers:start -->", "<!-- numbers:end -->",
+                '      <dl class="facts">\n' + "\n".join(f"        <dt>{k}</dt><dd>{v}</dd>" for k, v in numbers) + "\n      </dl>\n      ")
 
 rel = next((e for e in feed if e["kind"] == "release"), None)
 if rel:

@@ -37,7 +37,29 @@
         </div>
         <div>
           <p>My own machine is a gaming laptop running Gentoo that I tune myself, from the BIOS and kernel build to power limits and GPU clocks. Most of my tools started as something I needed there, and I keep <a href="https://github.com/tarilka0gg/system-lab">notes and measurements</a> of what worked and what did not.</p>
-          <p>I also work with <a href="https://github.com/breezyops-devlabs">BreezyOps Development Labs</a>, the company of <a href="https://github.com/danielrobbins">Daniel Robbins</a>, creator of Gentoo and Funtoo: testing, bug reports and fixes for its projects.</p>
+          <p>I also work with <a href="https://github.com/breezyops-devlabs">BreezyOps Development Labs</a>, the company of <a href="https://github.com/danielrobbins">Daniel Robbins</a>, creator of Gentoo and Funtoo. I am a founding engineer there and a co-founder of several of its projects. Most of that work is in private repositories; in public I test his open-source tools and send fixes.</p>
+        </div>
+      </div>
+
+      <p class="section-label">In numbers</p>
+      <!-- numbers:start -->
+      <dl class="facts">
+        <dt>Public projects</dt><dd>16 on this site</dd>
+        <dt>Releases</dt><dd>69 so far</dd>
+        <dt>Last 30 days</dt><dd>339 commits, most in <a href="../projects/mcli/">mcli</a>, <a href="../projects/ytcli/">ytcli</a>, <a href="../projects/underterm/">underterm</a>, <a href="../projects/underlay/">underlay</a></dd>
+        <dt>Merged upstream</dt><dd>11 pull requests in other people's public projects</dd>
+        <dt>Refreshed</dt><dd>Dec 24, 2026, by itself every day</dd>
+      </dl>
+      
+<!-- numbers:end -->
+
+      <p class="section-label">Why terminal apps</p>
+      <div class="grid-2">
+        <div>
+          <p>A chat, a video or a page does not need a whole browser to itself. My terminal apps show the same pictures and video, start at once and stay small enough to leave open all day.</p>
+        </div>
+        <div>
+          <p>They share one idea: crisp letters on top, and a finer picture drawn <em>under</em> them. It began as the cover art of a music player, became the library <a href="../projects/underlay/">underlay</a>, and then needed a terminal that shows such pictures quickly, so I wrote <a href="../projects/underterm/">underterm</a>.</p>
         </div>
       </div>
 
@@ -69,6 +91,30 @@
         </li>
       </ul>
 
+      <p class="section-label">Some results</p>
+      <ul class="projects">
+        <li>
+          <div><a class="title" href="../projects/underterm/">A faster terminal</a><span class="kind">underterm</span></div>
+          <p class="desc">4.6 ms from a key press to the changed picture and about 8 MB for a new window, measured beside foot, Alacritty, kitty, Ghostty, st and xterm on the same laptop.</p>
+        </li>
+        <li>
+          <div><a class="title" href="../projects/ytcli/">Video in a terminal</a><span class="kind">ytcli · underterm</span></div>
+          <p class="desc">A 1080p60 video filling a 2560x1440 window takes about 1 % of one core in underterm, because the compositor shows the frames itself (Wayland, Intel graphics).</p>
+        </li>
+        <li>
+          <div><a class="title" href="../notes/bios-unlock-undervolt/">30 % more clock, same power</a><span class="kind">note</span></div>
+          <p class="desc">Undervolting the laptop's i7-14650HX raised the all-core clock from 2733 to 3553 MHz at the same 80 W. It took a patched BIOS to get there.</p>
+        </li>
+        <li>
+          <div><a class="title" href="../projects/ring-2zero/">Only what changed</a><span class="kind">Ring-2Zero</span></div>
+          <p class="desc">On a real desktop Ring-2Zero skips 85 to 99 % of the screen's tiles and sends just the rest.</p>
+        </li>
+        <li>
+          <div><a class="title" href="https://github.com/tarilka0gg/kernel-matrix">7,614 kernel configs</a><span class="kind">kernel-matrix</span></div>
+          <p class="desc">One matrix of processors, graphics, platforms, embedded controllers and modems, with a check for the options Kconfig silently drops.</p>
+        </li>
+      </ul>
+
       <p class="section-label">How I work</p>
       <ul class="projects">
         <li>
@@ -87,6 +133,14 @@
           <div><span class="title">Built from need</span></div>
           <p class="desc">Tools start as fixes for problems on my own machine and grow from there.</p>
         </li>
+        <li>
+          <div><span class="title">Measure, then change</span></div>
+          <p class="desc">A slow or broken thing gets measured first. The dead ends stay in the notes too, so nobody has to repeat them.</p>
+        </li>
+        <li>
+          <div><span class="title">Light by default</span></div>
+          <p class="desc">An idle program should use no processor time. Memory, wakeups and battery count as much as features.</p>
+        </li>
       </ul>
 
       <p class="section-label">Languages and tools</p>
@@ -97,12 +151,33 @@
         <li>QEMU / KVM</li><li>GitHub Actions</li>
       </ul>
 
+      <p class="section-label">Notes I have written</p>
+      <ul class="projects">
+        <li>
+          <div><a class="title" href="../notes/bios-unlock-undervolt/">BIOS unlock and CPU undervolt</a></div>
+          <p class="desc">Making the voltage mailbox work on the Victus 16, and finding what held it at 44 W.</p>
+        </li>
+        <li>
+          <div><a class="title" href="../notes/autofdo-propeller-kernel/">Kernel with AutoFDO and Propeller</a></div>
+          <p class="desc">What to record, which tool reads it, and why clang 22 breaks the chain.</p>
+        </li>
+        <li>
+          <div><a class="title" href="../notes/gpu-offset-wayland/">NVIDIA clock offset on Wayland</a></div>
+          <p class="desc">An X server that runs for a second at boot, only to set the clocks.</p>
+        </li>
+        <li>
+          <div><a class="title" href="../notes/kconfig-traps/">Kconfig traps</a></div>
+          <p class="desc">What goes wrong when thousands of kernel configs are merged from pieces.</p>
+        </li>
+      </ul>
+
       <p class="section-label">My setup</p>
       <dl class="facts">
         <dt>Machine</dt><dd>HP Victus 16: Intel i7-14650HX, NVIDIA RTX 4070 laptop GPU</dd>
         <dt>System</dt><dd>Gentoo with OpenRC, a CachyOS-based kernel built with Clang</dd>
         <dt>Desktop</dt><dd>niri (scrolling tiling Wayland) with the Noctalia shell</dd>
         <dt>Terminal</dt><dd>underterm, zsh, micro</dd>
+        <dt>My own apps in use</dt><dd><code>chat</code> for messages and calls, <code>yt</code> for YouTube, <code>music</code> for music, <code>hub</code> for GitHub</dd>
       </dl>
 
       <p class="section-label">Timeline</p>
@@ -120,6 +195,7 @@
       <dl class="facts">
         <dt>Email</dt><dd><a href="mailto:tarilka0gg@gmail.com">tarilka0gg@gmail.com</a></dd>
         <dt>BreezyOps questions</dt><dd><a href="mailto:pvovnianko@breezyops.com">pvovnianko@breezyops.com</a></dd>
+        <dt>Good reasons to write</dt><dd>A bug with steps to repeat it, hardware I do not have, a measurement that disagrees with mine</dd>
         <dt>Bugs and ideas</dt><dd>Issues in the project's repository on <a href="https://github.com/tarilka0gg">GitHub</a></dd>
         <dt>Languages</dt><dd>English, Ukrainian, Russian</dd>
       </dl>
