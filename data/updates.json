@@ -1,5 +1,13 @@
 [
  {
+  "date": "2026-12-24T14:31:25Z",
+  "title": "underchat 0.3.1",
+  "repo": "underchat",
+  "kind": "release",
+  "url": "https://github.com/tarilka0gg/underchat/releases/tag/v0.3.1",
+  "page": "projects/underchat/"
+ },
+ {
   "date": "2026-12-23T22:29:51Z",
   "title": "underchat 0.3.0",
   "repo": "underchat",
@@ -309,14 +317,6 @@
   "repo": "simple-linux",
   "kind": "release",
   "url": "https://github.com/tarilka0gg/simple-linux/releases/tag/v0.2.37",
-  "page": "projects/simple-linux/"
- },
- {
-  "date": "2026-10-20T13:50:45Z",
-  "title": "Simple Linux 0.2.36",
-  "repo": "simple-linux",
-  "kind": "release",
-  "url": "https://github.com/tarilka0gg/simple-linux/releases/tag/v0.2.36",
   "page": "projects/simple-linux/"
  }
 ]

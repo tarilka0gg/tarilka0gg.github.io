@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-24T14:29:45Z",
+ "updated": "2026-12-24T14:31:54Z",
  "repos": {
   "underchat": {
-   "pushed_at": "2026-12-23T22:29:51Z",
-   "commits_30d": 39,
-   "releases": 5,
+   "pushed_at": "2026-12-24T14:31:24Z",
+   "commits_30d": 43,
+   "releases": 6,
    "latest_release": {
-    "tag": "v0.3.0",
-    "date": "2026-12-23T22:29:51Z",
-    "url": "https://github.com/tarilka0gg/underchat/releases/tag/v0.3.0"
+    "tag": "v0.3.1",
+    "date": "2026-12-24T14:31:25Z",
+    "url": "https://github.com/tarilka0gg/underchat/releases/tag/v0.3.1"
    }
   },
   "underterm": {
