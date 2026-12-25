@@ -1,5 +1,29 @@
 [
  {
+  "date": "2026-12-25T10:03:24Z",
+  "title": "underterm 1.3.0",
+  "repo": "underterm",
+  "kind": "release",
+  "url": "https://github.com/tarilka0gg/underterm/releases/tag/v1.3.0",
+  "page": "projects/underterm/"
+ },
+ {
+  "date": "2026-12-24T23:16:05Z",
+  "title": "mcli 1.2.1",
+  "repo": "mcli",
+  "kind": "release",
+  "url": "https://github.com/tarilka0gg/mcli/releases/tag/v1.2.1",
+  "page": "projects/mcli/"
+ },
+ {
+  "date": "2026-12-24T20:12:17Z",
+  "title": "mcli 1.2.0",
+  "repo": "mcli",
+  "kind": "release",
+  "url": "https://github.com/tarilka0gg/mcli/releases/tag/v1.2.0",
+  "page": "projects/mcli/"
+ },
+ {
   "date": "2026-12-24T14:31:25Z",
   "title": "underchat 0.3.1",
   "repo": "underchat",
@@ -294,29 +318,5 @@
   "kind": "merged PR",
   "url": "https://github.com/danielrobbins/unroot/pull/47",
   "page": null
- },
- {
-  "date": "2026-10-20T21:05:47Z",
-  "title": "Simple Linux 0.2.39",
-  "repo": "simple-linux",
-  "kind": "release",
-  "url": "https://github.com/tarilka0gg/simple-linux/releases/tag/v0.2.39",
-  "page": "projects/simple-linux/"
- },
- {
-  "date": "2026-10-20T19:04:42Z",
-  "title": "Simple Linux 0.2.38",
-  "repo": "simple-linux",
-  "kind": "release",
-  "url": "https://github.com/tarilka0gg/simple-linux/releases/tag/v0.2.38",
-  "page": "projects/simple-linux/"
- },
- {
-  "date": "2026-10-20T17:42:32Z",
-  "title": "Simple Linux 0.2.37",
-  "repo": "simple-linux",
-  "kind": "release",
-  "url": "https://github.com/tarilka0gg/simple-linux/releases/tag/v0.2.37",
-  "page": "projects/simple-linux/"
  }
 ]
