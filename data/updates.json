@@ -1,5 +1,37 @@
 [
  {
+  "date": "2026-12-26T00:45:02Z",
+  "title": "underterm 1.3.3",
+  "repo": "underterm",
+  "kind": "release",
+  "url": "https://github.com/tarilka0gg/underterm/releases/tag/v1.3.3",
+  "page": "projects/underterm/"
+ },
+ {
+  "date": "2026-12-25T19:56:58Z",
+  "title": "underterm 1.3.2",
+  "repo": "underterm",
+  "kind": "release",
+  "url": "https://github.com/tarilka0gg/underterm/releases/tag/v1.3.2",
+  "page": "projects/underterm/"
+ },
+ {
+  "date": "2026-12-25T15:18:13Z",
+  "title": "underterm 1.3.1",
+  "repo": "underterm",
+  "kind": "release",
+  "url": "https://github.com/tarilka0gg/underterm/releases/tag/v1.3.1",
+  "page": "projects/underterm/"
+ },
+ {
+  "date": "2026-12-25T14:41:40Z",
+  "title": "mcli 1.3.0",
+  "repo": "mcli",
+  "kind": "release",
+  "url": "https://github.com/tarilka0gg/mcli/releases/tag/v1.3.0",
+  "page": "projects/mcli/"
+ },
+ {
   "date": "2026-12-25T10:03:24Z",
   "title": "underterm 1.3.0",
   "repo": "underterm",
@@ -286,37 +318,5 @@
   "kind": "release",
   "url": "https://github.com/tarilka0gg/simple-linux/releases/tag/v0.2.46",
   "page": "projects/simple-linux/"
- },
- {
-  "date": "2026-10-25T10:52:31Z",
-  "title": "Simple Linux 0.2.41",
-  "repo": "simple-linux",
-  "kind": "release",
-  "url": "https://github.com/tarilka0gg/simple-linux/releases/tag/v0.2.41",
-  "page": "projects/simple-linux/"
- },
- {
-  "date": "2026-10-25T09:53:22Z",
-  "title": "Simple Linux 0.2.40",
-  "repo": "simple-linux",
-  "kind": "release",
-  "url": "https://github.com/tarilka0gg/simple-linux/releases/tag/v0.2.40",
-  "page": "projects/simple-linux/"
- },
- {
-  "date": "2026-10-21T14:56:29Z",
-  "title": "Remove unused functions and an unincluded header",
-  "repo": "danielrobbins/unroot",
-  "kind": "merged PR",
-  "url": "https://github.com/danielrobbins/unroot/pull/48",
-  "page": null
- },
- {
-  "date": "2026-10-21T14:56:21Z",
-  "title": "Stub enterNamespace so 'make test' links without LTO",
-  "repo": "danielrobbins/unroot",
-  "kind": "merged PR",
-  "url": "https://github.com/danielrobbins/unroot/pull/47",
-  "page": null
  }
 ]

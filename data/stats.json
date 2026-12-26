@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T11:04:12Z",
+ "updated": "2026-12-26T10:36:04Z",
  "repos": {
   "underchat": {
    "pushed_at": "2026-12-24T14:31:24Z",
@@ -12,13 +12,13 @@
    }
   },
   "underterm": {
-   "pushed_at": "2026-12-25T10:03:23Z",
-   "commits_30d": 60,
-   "releases": 7,
+   "pushed_at": "2026-12-26T10:10:07Z",
+   "commits_30d": 76,
+   "releases": 10,
    "latest_release": {
-    "tag": "v1.3.0",
-    "date": "2026-12-25T10:03:24Z",
-    "url": "https://github.com/tarilka0gg/underterm/releases/tag/v1.3.0"
+    "tag": "v1.3.3",
+    "date": "2026-12-26T00:45:02Z",
+    "url": "https://github.com/tarilka0gg/underterm/releases/tag/v1.3.3"
    }
   },
   "ytcli": {
@@ -32,13 +32,13 @@
    }
   },
   "mcli": {
-   "pushed_at": "2026-12-24T23:16:04Z",
-   "commits_30d": 100,
-   "releases": 6,
+   "pushed_at": "2026-12-25T14:41:40Z",
+   "commits_30d": 102,
+   "releases": 7,
    "latest_release": {
-    "tag": "v1.2.1",
-    "date": "2026-12-24T23:16:05Z",
-    "url": "https://github.com/tarilka0gg/mcli/releases/tag/v1.2.1"
+    "tag": "v1.3.0",
+    "date": "2026-12-25T14:41:40Z",
+    "url": "https://github.com/tarilka0gg/mcli/releases/tag/v1.3.0"
    }
   },
   "underhub": {
