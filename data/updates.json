@@ -1,5 +1,37 @@
 [
  {
+  "date": "2026-12-27T00:04:32Z",
+  "title": "underterm 1.3.6",
+  "repo": "underterm",
+  "kind": "release",
+  "url": "https://github.com/tarilka0gg/underterm/releases/tag/v1.3.6",
+  "page": "projects/underterm/"
+ },
+ {
+  "date": "2026-12-26T22:18:53Z",
+  "title": "underterm 1.3.5",
+  "repo": "underterm",
+  "kind": "release",
+  "url": "https://github.com/tarilka0gg/underterm/releases/tag/v1.3.5",
+  "page": "projects/underterm/"
+ },
+ {
+  "date": "2026-12-26T21:12:09Z",
+  "title": "mcli 1.4.0",
+  "repo": "mcli",
+  "kind": "release",
+  "url": "https://github.com/tarilka0gg/mcli/releases/tag/v1.4.0",
+  "page": "projects/mcli/"
+ },
+ {
+  "date": "2026-12-26T21:08:08Z",
+  "title": "underterm 1.3.4",
+  "repo": "underterm",
+  "kind": "release",
+  "url": "https://github.com/tarilka0gg/underterm/releases/tag/v1.3.4",
+  "page": "projects/underterm/"
+ },
+ {
   "date": "2026-12-26T00:45:02Z",
   "title": "underterm 1.3.3",
   "repo": "underterm",
@@ -286,37 +318,5 @@
   "kind": "merged PR",
   "url": "https://github.com/noctalia-dev/noctalia/pull/5475",
   "page": null
- },
- {
-  "date": "2026-11-24T16:18:02Z",
-  "title": "perf(render): skip mipmaps for textures that are never minified",
-  "repo": "noctalia-dev/noctalia",
-  "kind": "merged PR",
-  "url": "https://github.com/noctalia-dev/noctalia/pull/5472",
-  "page": null
- },
- {
-  "date": "2026-11-24T16:16:25Z",
-  "title": "perf(launcher): build the calculator on first use",
-  "repo": "noctalia-dev/noctalia",
-  "kind": "merged PR",
-  "url": "https://github.com/noctalia-dev/noctalia/pull/5474",
-  "page": null
- },
- {
-  "date": "2026-11-24T16:04:52Z",
-  "title": "fix(ui): skip relayout when flex padding is unchanged",
-  "repo": "noctalia-dev/noctalia",
-  "kind": "merged PR",
-  "url": "https://github.com/noctalia-dev/noctalia/pull/5473",
-  "page": null
- },
- {
-  "date": "2026-10-28T21:59:53Z",
-  "title": "Simple Linux 0.2.46",
-  "repo": "simple-linux",
-  "kind": "release",
-  "url": "https://github.com/tarilka0gg/simple-linux/releases/tag/v0.2.46",
-  "page": "projects/simple-linux/"
  }
 ]
