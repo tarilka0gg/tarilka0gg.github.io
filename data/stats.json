@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T10:42:19Z",
+ "updated": "2026-12-28T12:25:04Z",
  "repos": {
   "underchat": {
    "pushed_at": "2026-12-24T14:31:24Z",
@@ -12,13 +12,13 @@
    }
   },
   "underterm": {
-   "pushed_at": "2026-12-27T10:41:12Z",
-   "commits_30d": 98,
-   "releases": 13,
+   "pushed_at": "2026-12-27T22:32:23Z",
+   "commits_30d": 128,
+   "releases": 19,
    "latest_release": {
-    "tag": "v1.3.6",
-    "date": "2026-12-27T00:04:32Z",
-    "url": "https://github.com/tarilka0gg/underterm/releases/tag/v1.3.6"
+    "tag": "v1.6.3",
+    "date": "2026-12-27T22:32:26Z",
+    "url": "https://github.com/tarilka0gg/underterm/releases/tag/v1.6.3"
    }
   },
   "ytcli": {
@@ -33,7 +33,7 @@
   },
   "mcli": {
    "pushed_at": "2026-12-26T21:12:09Z",
-   "commits_30d": 107,
+   "commits_30d": 106,
    "releases": 8,
    "latest_release": {
     "tag": "v1.4.0",
@@ -110,8 +110,8 @@
    "latest_release": null
   },
   "Ring-2Zero": {
-   "pushed_at": "2026-10-20T11:21:02Z",
-   "commits_30d": 0,
+   "pushed_at": "2026-12-27T12:22:37Z",
+   "commits_30d": 1,
    "releases": 1,
    "latest_release": {
     "tag": "v0.400.0",

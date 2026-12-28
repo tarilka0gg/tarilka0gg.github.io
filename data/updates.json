@@ -1,5 +1,53 @@
 [
  {
+  "date": "2026-12-27T22:32:26Z",
+  "title": "underterm 1.6.3",
+  "repo": "underterm",
+  "kind": "release",
+  "url": "https://github.com/tarilka0gg/underterm/releases/tag/v1.6.3",
+  "page": "projects/underterm/"
+ },
+ {
+  "date": "2026-12-27T19:08:37Z",
+  "title": "underterm 1.6.2",
+  "repo": "underterm",
+  "kind": "release",
+  "url": "https://github.com/tarilka0gg/underterm/releases/tag/v1.6.2",
+  "page": "projects/underterm/"
+ },
+ {
+  "date": "2026-12-27T18:48:46Z",
+  "title": "underterm 1.6.1",
+  "repo": "underterm",
+  "kind": "release",
+  "url": "https://github.com/tarilka0gg/underterm/releases/tag/v1.6.1",
+  "page": "projects/underterm/"
+ },
+ {
+  "date": "2026-12-27T15:52:03Z",
+  "title": "underterm 1.6.0",
+  "repo": "underterm",
+  "kind": "release",
+  "url": "https://github.com/tarilka0gg/underterm/releases/tag/v1.6.0",
+  "page": "projects/underterm/"
+ },
+ {
+  "date": "2026-12-27T11:38:42Z",
+  "title": "underterm 1.5.0",
+  "repo": "underterm",
+  "kind": "release",
+  "url": "https://github.com/tarilka0gg/underterm/releases/tag/v1.5.0",
+  "page": "projects/underterm/"
+ },
+ {
+  "date": "2026-12-27T10:57:24Z",
+  "title": "underterm 1.4.0",
+  "repo": "underterm",
+  "kind": "release",
+  "url": "https://github.com/tarilka0gg/underterm/releases/tag/v1.4.0",
+  "page": "projects/underterm/"
+ },
+ {
   "date": "2026-12-27T00:04:32Z",
   "title": "underterm 1.3.6",
   "repo": "underterm",
@@ -270,53 +318,5 @@
   "kind": "release",
   "url": "https://github.com/tarilka0gg/ytcli/releases/tag/v1.0.0",
   "page": "projects/ytcli/"
- },
- {
-  "date": "2026-11-24T20:02:47Z",
-  "title": "perf(clipboard): decode list thumbnails on a worker",
-  "repo": "noctalia-dev/noctalia",
-  "kind": "merged PR",
-  "url": "https://github.com/noctalia-dev/noctalia/pull/5471",
-  "page": null
- },
- {
-  "date": "2026-11-24T19:20:23Z",
-  "title": "perf(dock): cache running app desktop-entry resolution",
-  "repo": "noctalia-dev/noctalia",
-  "kind": "merged PR",
-  "url": "https://github.com/noctalia-dev/noctalia/pull/5470",
-  "page": null
- },
- {
-  "date": "2026-11-24T17:25:23Z",
-  "title": "perf(lock-keys): keep LED brightness files open between polls",
-  "repo": "noctalia-dev/noctalia",
-  "kind": "merged PR",
-  "url": "https://github.com/noctalia-dev/noctalia/pull/5466",
-  "page": null
- },
- {
-  "date": "2026-11-24T17:21:14Z",
-  "title": "perf(sysmon): keep cpufreq files open between samples",
-  "repo": "noctalia-dev/noctalia",
-  "kind": "merged PR",
-  "url": "https://github.com/noctalia-dev/noctalia/pull/5468",
-  "page": null
- },
- {
-  "date": "2026-11-24T17:12:38Z",
-  "title": "perf(toplevels): coalesce toplevel change notifications",
-  "repo": "noctalia-dev/noctalia",
-  "kind": "merged PR",
-  "url": "https://github.com/noctalia-dev/noctalia/pull/5469",
-  "page": null
- },
- {
-  "date": "2026-11-24T16:36:48Z",
-  "title": "refactor: remove unused functions",
-  "repo": "noctalia-dev/noctalia",
-  "kind": "merged PR",
-  "url": "https://github.com/noctalia-dev/noctalia/pull/5475",
-  "page": null
  }
 ]
