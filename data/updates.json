@@ -1,5 +1,13 @@
 [
  {
+  "date": "2026-12-30T09:14:04Z",
+  "title": "underterm 1.10.0",
+  "repo": "underterm",
+  "kind": "release",
+  "url": "https://github.com/tarilka0gg/underterm/releases/tag/v1.10.0",
+  "page": "projects/underterm/"
+ },
+ {
   "date": "2026-12-29T10:40:25Z",
   "title": "ytcli yt 1.1.1",
   "repo": "ytcli",
@@ -310,13 +318,5 @@
   "kind": "release",
   "url": "https://github.com/tarilka0gg/underlay/releases/tag/v0.2.0",
   "page": "projects/underlay/"
- },
- {
-  "date": "2026-12-21T22:26:26Z",
-  "title": "underterm 1.1.0",
-  "repo": "underterm",
-  "kind": "release",
-  "url": "https://github.com/tarilka0gg/underterm/releases/tag/v1.1.0",
-  "page": "projects/underterm/"
  }
 ]

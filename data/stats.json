@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T11:37:23Z",
+ "updated": "2026-12-30T11:14:18Z",
  "repos": {
   "underchat": {
    "pushed_at": "2026-12-24T14:31:24Z",
@@ -12,13 +12,13 @@
    }
   },
   "underterm": {
-   "pushed_at": "2026-12-29T00:39:04Z",
-   "commits_30d": 142,
-   "releases": 25,
+   "pushed_at": "2026-12-30T09:14:04Z",
+   "commits_30d": 149,
+   "releases": 26,
    "latest_release": {
-    "tag": "v1.9.0",
-    "date": "2026-12-29T00:39:05Z",
-    "url": "https://github.com/tarilka0gg/underterm/releases/tag/v1.9.0"
+    "tag": "v1.10.0",
+    "date": "2026-12-30T09:14:04Z",
+    "url": "https://github.com/tarilka0gg/underterm/releases/tag/v1.10.0"
    }
   },
   "ytcli": {
