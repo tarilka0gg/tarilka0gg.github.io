@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-30T11:14:18Z",
+ "updated": "2026-12-31T11:33:03Z",
  "repos": {
   "underchat": {
-   "pushed_at": "2026-12-24T14:31:24Z",
-   "commits_30d": 43,
-   "releases": 6,
+   "pushed_at": "2026-12-30T18:53:29Z",
+   "commits_30d": 44,
+   "releases": 7,
    "latest_release": {
-    "tag": "v0.3.1",
-    "date": "2026-12-24T14:31:25Z",
-    "url": "https://github.com/tarilka0gg/underchat/releases/tag/v0.3.1"
+    "tag": "v0.4.0",
+    "date": "2026-12-30T18:53:30Z",
+    "url": "https://github.com/tarilka0gg/underchat/releases/tag/v0.4.0"
    }
   },
   "underterm": {
@@ -32,13 +32,13 @@
    }
   },
   "mcli": {
-   "pushed_at": "2026-12-26T21:12:09Z",
-   "commits_30d": 99,
-   "releases": 8,
+   "pushed_at": "2026-12-30T23:42:23Z",
+   "commits_30d": 109,
+   "releases": 10,
    "latest_release": {
-    "tag": "v1.4.0",
-    "date": "2026-12-26T21:12:09Z",
-    "url": "https://github.com/tarilka0gg/mcli/releases/tag/v1.4.0"
+    "tag": "v1.6.0",
+    "date": "2026-12-30T23:17:17Z",
+    "url": "https://github.com/tarilka0gg/mcli/releases/tag/v1.6.0"
    }
   },
   "underhub": {
