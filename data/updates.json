@@ -1,5 +1,29 @@
 [
  {
+  "date": "2026-12-31T12:48:03Z",
+  "title": "mcli 1.7.0",
+  "repo": "mcli",
+  "kind": "release",
+  "url": "https://github.com/tarilka0gg/mcli/releases/tag/v1.7.0",
+  "page": "projects/mcli/"
+ },
+ {
+  "date": "2026-12-31T12:00:04Z",
+  "title": "underterm 1.11.0",
+  "repo": "underterm",
+  "kind": "release",
+  "url": "https://github.com/tarilka0gg/underterm/releases/tag/v1.11.0",
+  "page": "projects/underterm/"
+ },
+ {
+  "date": "2026-12-31T11:56:13Z",
+  "title": "mcli 1.6.1",
+  "repo": "mcli",
+  "kind": "release",
+  "url": "https://github.com/tarilka0gg/mcli/releases/tag/v1.6.1",
+  "page": "projects/mcli/"
+ },
+ {
   "date": "2026-12-30T23:17:17Z",
   "title": "mcli 1.6.0",
   "repo": "mcli",
@@ -294,29 +318,5 @@
   "kind": "release",
   "url": "https://github.com/tarilka0gg/mcli/releases/tag/v1.1.0",
   "page": "projects/mcli/"
- },
- {
-  "date": "2026-12-23T11:07:21Z",
-  "title": "ytcli yt 1.1.0",
-  "repo": "ytcli",
-  "kind": "release",
-  "url": "https://github.com/tarilka0gg/ytcli/releases/tag/v1.1.0",
-  "page": "projects/ytcli/"
- },
- {
-  "date": "2026-12-23T11:07:09Z",
-  "title": "underterm 1.2.0",
-  "repo": "underterm",
-  "kind": "release",
-  "url": "https://github.com/tarilka0gg/underterm/releases/tag/v1.2.0",
-  "page": "projects/underterm/"
- },
- {
-  "date": "2026-12-23T11:07:03Z",
-  "title": "underlay 0.3.0",
-  "repo": "underlay",
-  "kind": "release",
-  "url": "https://github.com/tarilka0gg/underlay/releases/tag/v0.3.0",
-  "page": "projects/underlay/"
  }
 ]
